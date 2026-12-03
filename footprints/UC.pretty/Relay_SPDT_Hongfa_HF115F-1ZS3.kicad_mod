@@ -1,0 +1,277 @@
+(footprint "Relay_SPDT_Hongfa_HF115F-1ZS3"
+	(version 20241229)
+	(generator "uc_mkfp")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "Hongfa HF115F 1 Form C 16 A, 5 mm pinning (order code version 3), 8 x 1.3 mm holes, contact pins paired; copper keep-out between coil and contacts for the 5 kV reinforced rating, https://source.hongfa.com/Uploads/Product/PDF/HF115F_en.pdf")
+	(tags "relay SPDT 16A HF115F")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "38858908-5e66-4bac-8f83-42a9b5c62cd6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_SPDT_Hongfa_HF115F-1ZS3"
+		(at 0 11.5 0)
+		(layer "F.Fab")
+		(uuid "50391688-4eed-41ce-a26b-2d0784f65e86")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e85599be-c95c-4eea-9e36-c0252e172eed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08a30209-ff4b-4d8f-bdd3-35b76a0ea58d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c6efa41-0c83-4eac-bafe-863555f2b190")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "A1" thru_hole rect
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "47df32ef-44b6-4499-a5ed-fd6b88f4e1bc")
+	)
+	(pad "A2" thru_hole circle
+		(at 0 7.56)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6bd52d78-114e-467f-b68d-3d9f7906c92c")
+	)
+	(pad "12" thru_hole circle
+		(at 15.12 0)
+		(size 2.8 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a3cb1e86-2042-42e3-9c07-236dabffdcc8")
+	)
+	(pad "12" thru_hole circle
+		(at 15.12 7.56)
+		(size 2.8 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e9cd398a-995c-4231-bf3b-8047246af444")
+	)
+	(pad "11" thru_hole circle
+		(at 20.16 0)
+		(size 2.8 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fa62c903-f310-4b17-b79f-6f473c3567fd")
+	)
+	(pad "11" thru_hole circle
+		(at 20.16 7.56)
+		(size 2.8 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cd4f6a5a-05c9-464c-8862-127692b325fd")
+	)
+	(pad "14" thru_hole circle
+		(at 25.2 0)
+		(size 2.8 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "44fb90c3-98a1-4b08-b4fe-dde0a10c4d8f")
+	)
+	(pad "14" thru_hole circle
+		(at 25.2 7.56)
+		(size 2.8 2.8)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "09835380-ec22-4cb0-9454-ff2339076429")
+	)
+	(fp_line
+		(start -2.6 -2.57)
+		(end 26.4 -2.57)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0eda9160-ff01-4ec1-825a-0ccca1852a15")
+	)
+	(fp_line
+		(start 26.4 -2.57)
+		(end 26.4 10.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "375ef30e-4a37-408c-9c15-b524b878fe50")
+	)
+	(fp_line
+		(start 26.4 10.13)
+		(end -2.6 10.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "90e9f7c8-9aeb-4b1b-9156-3486b9ec0116")
+	)
+	(fp_line
+		(start -2.6 10.13)
+		(end -2.6 -2.57)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0fe5d478-782f-4764-b920-6864598e014e")
+	)
+	(fp_line
+		(start -2.72 -2.69)
+		(end 26.95 -2.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5fcf9f42-6caa-436d-8251-f463fffc76d5")
+	)
+	(fp_line
+		(start 26.95 -2.69)
+		(end 26.95 10.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7547f03-32f0-46ab-a786-5896631ab39e")
+	)
+	(fp_line
+		(start 26.95 10.25)
+		(end -2.72 10.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9f3d8335-2e74-4a2c-bf40-e74e8927ae7b")
+	)
+	(fp_line
+		(start -2.72 10.25)
+		(end -2.72 -2.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "da198a06-7794-4d5e-a8e5-7892d49dfbf1")
+	)
+	(fp_text user "COIL"
+		(at 4 3.78 90)
+		(layer "F.Fab")
+		(uuid "fb13b0b1-19df-48f4-b581-bbe36b349090")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(uuid "29b5305f-e51b-411b-bbd5-077ef97f07ec")
+		(name "coil-contact isolation")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 2 -2.57)
+				(xy 13.4 -2.57)
+				(xy 13.4 10.13)
+				(xy 2 10.13)
+			)
+		)
+	)
+	(fp_rect
+		(start -3.1 -3.07)
+		(end 27.25 10.63)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9fb47be6-d978-44da-a868-9274bc564aa5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8a965a16-ab6c-4394-af1e-a016fbb53b9e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
