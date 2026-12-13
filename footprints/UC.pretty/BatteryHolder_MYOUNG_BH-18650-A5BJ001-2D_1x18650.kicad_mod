@@ -1,0 +1,165 @@
+(footprint "BatteryHolder_MYOUNG_BH-18650-A5BJ001-2D_1x18650"
+	(version 20241229)
+	(generator "uc_mkfp")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "MYOUNG BH-18650-A5BJ001-2D 1 x 18650 holder, THT, terminals 72.3 mm apart (2.5 mm holes), 2 x 3 mm pegs 55.5 mm apart, body 77.8 x 20.8 mm (drawing WD-CP-0336, LCSC C19184083); pad 1 = +. Check against a sample")
+	(tags "battery holder 18650 MYOUNG")
+	(property "Reference" "REF**"
+		(at 0 -12.5 0)
+		(layer "F.SilkS")
+		(uuid "4b5f867c-19a8-4482-8bbc-c89e25622b81")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BatteryHolder_MYOUNG_BH-18650-A5BJ001-2D_1x18650"
+		(at 0 12.5 0)
+		(layer "F.Fab")
+		(uuid "d6221e1a-9be6-46dd-b572-cec34f9884eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5866764b-4acb-4ccc-8731-ff609dee9928")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48e69959-aeb1-4bf5-9d85-3a98e97abb29")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1480491-48c0-482f-b672-a617728a08e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 4 4)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "877217b3-d6bf-422d-89be-965a9b6dd12a")
+	)
+	(pad "2" thru_hole circle
+		(at 72.3 0)
+		(size 4 4)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fdee09f6-4f5d-4a1f-9964-379a6471de24")
+	)
+	(pad "" np_thru_hole circle
+		(at 8.4 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "43af312f-d271-4e96-95d3-91cf7e5c08ed")
+	)
+	(pad "" np_thru_hole circle
+		(at 63.9 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "24d493a7-8ffc-4a57-a8a6-0742c1365494")
+	)
+	(fp_rect
+		(start -2.75 -10.4)
+		(end 75.05 10.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "096803e9-3ac6-4a84-947b-40b6fb4d0035")
+	)
+	(fp_rect
+		(start -2.86 -10.51)
+		(end 75.16 10.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "218a3fe3-b47c-4649-8231-95eab9a991d1")
+	)
+	(fp_text user "+"
+		(at 4 -4 0)
+		(layer "F.SilkS")
+		(uuid "5a516a37-fb28-4d14-a4cd-3ca0e9a1361f")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at 68.3 -4 0)
+		(layer "F.SilkS")
+		(uuid "aafaad58-9825-477a-831c-224df23291f0")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+		)
+	)
+	(fp_rect
+		(start -3.25 -10.9)
+		(end 75.55 10.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "dfb25ffa-2d11-4c4d-8d5e-bb2eb3edb4a8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "913f3f9c-00bd-4510-babc-1d00e9b57a7b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
